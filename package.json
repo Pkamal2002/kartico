@@ -1,0 +1,31 @@
+{
+  "name": "kartico_backend",
+  "version": "1.0.0",
+  "description": "A backend in fastify for the E-com.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "E-com",
+    "fastify",
+    "backend"
+  ],
+  "author": "Prafull_Kamal",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/formbody": "^8.0.2",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.1",
+    "fastify": "^5.5.0",
+    "fastify-oauth2": "^4.5.0",
+    "fastify-plugin": "^5.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "node-fetch": "^3.3.2",
+    "resend": "^6.0.2"
+  }
+}
